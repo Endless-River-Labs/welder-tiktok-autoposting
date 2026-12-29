@@ -1,0 +1,43 @@
+{
+  "name": "welder-tiktok-autoposting",
+  "version": "1.0.0",
+  "description": "Post videos and photo sets to your TikTok from Claude, now or on a schedule, with your choice of audience, cover and labels.",
+  "author": {
+    "name": "Endless River",
+    "email": "hello@weldergtm.com",
+    "url": "https://weldergtm.com"
+  },
+  "homepage": "https://weldergtm.com",
+  "repository": "https://github.com/Endless-River-Labs/welder-tiktok-autoposting",
+  "license": "MIT",
+  "keywords": [
+    "tiktok",
+    "tiktok-autoposting",
+    "tiktok-auto-post",
+    "post-to-tiktok",
+    "upload-to-tiktok",
+    "tiktok-scheduler",
+    "schedule-tiktok-posts",
+    "tiktok-video-upload",
+    "tiktok-photo-carousel",
+    "tiktok-slideshow",
+    "tiktok-captions",
+    "tiktok-hashtags",
+    "tiktok-drafts",
+    "tiktok-for-business",
+    "tiktok-manager",
+    "short-video",
+    "ugc",
+    "content-creator",
+    "social-media-autoposting",
+    "social-media-scheduling",
+    "content-calendar",
+    "welder"
+  ],
+  "displayName": "Welder: TikTok Autoposting",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://weldergtm.com/privacy",
+  "supportUrl": "https://weldergtm.com/support",
+  "documentationUrl": "https://weldergtm.com/docs",
+  "termsOfServiceUrl": "https://weldergtm.com/terms"
+}

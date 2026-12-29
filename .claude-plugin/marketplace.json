@@ -1,0 +1,20 @@
+{
+  "name": "welder-tiktok-autoposting",
+  "owner": {
+    "name": "Endless River",
+    "email": "hello@weldergtm.com",
+    "url": "https://weldergtm.com"
+  },
+  "metadata": {
+    "description": "Post videos and photo sets to your TikTok from Claude, now or on a schedule, with your choice of audience, cover and labels.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "welder-tiktok-autoposting",
+      "source": "./",
+      "description": "Post videos and photo sets to your TikTok from Claude, now or on a schedule, with your choice of audience, cover and labels.",
+      "version": "1.0.0"
+    }
+  ]
+}
